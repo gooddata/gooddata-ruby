@@ -101,7 +101,7 @@ Gem::Specification.new do |s|
   end
   s.add_dependency 'gli', '~> 2.15'
   s.add_dependency 'gooddata_datawarehouse', '~> 0.0.12' if RUBY_PLATFORM == 'java'
-  s.add_dependency 'highline', '= 2.0.0.pre.develop.14'
+  s.add_dependency 'highline', '= 2.1.0'
   s.add_dependency 'multi_json', '~> 1.12'
   s.add_dependency 'parseconfig', '~> 1.0'
   s.add_dependency 'path_expander', '< 1.1.2'
