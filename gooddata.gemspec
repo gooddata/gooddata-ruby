@@ -57,7 +57,7 @@ Gem::Specification.new do |s|
     s.add_dependency 'rubyzip', '~> 1.2', '>= 1.2.1'
     s.add_dependency 'unf', '~> 0.1.4'
   end
-  s.add_development_dependency 'simplecov', '~> 0.12'
+  s.add_development_dependency 'simplecov', '~> 1.0'
   s.add_development_dependency 'yard', '~> 0.9.11'
   s.add_development_dependency 'yard-rspec', '~> 0.1'
   s.add_development_dependency 'pry'
