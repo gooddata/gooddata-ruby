@@ -55,7 +55,7 @@ Gem::Specification.new do |s|
     s.add_dependency 'json_pure', '~> 1.8'
     s.add_dependency 'restforce', '>= 2.4', '< 4.0'
     s.add_dependency 'rubyzip', '~> 1.2', '>= 1.2.1'
-    s.add_dependency 'unf', '~> 0.1.4'
+    s.add_dependency 'unf', '~> 0.2.0'
   end
   s.add_development_dependency 'simplecov', '~> 0.12'
   s.add_development_dependency 'yard', '~> 0.9.11'
