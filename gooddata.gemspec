@@ -53,7 +53,7 @@ Gem::Specification.new do |s|
     s.add_dependency 'azure-storage-blob', '~> 1.1.0'
     s.add_dependency 'nokogiri', '~> 1.10.0'
     s.add_dependency 'json_pure', '~> 1.8'
-    s.add_dependency 'restforce', '>= 2.4', '< 4.0'
+    s.add_dependency 'restforce', '>= 2.4', '< 8.0.2'
     s.add_dependency 'rubyzip', '~> 1.2', '>= 1.2.1'
     s.add_dependency 'unf', '~> 0.1.4'
   end
