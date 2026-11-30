@@ -51,7 +51,7 @@ Gem::Specification.new do |s|
     s.add_development_dependency 'webmock', '~> 2.3.1'
 
     s.add_dependency 'azure-storage-blob', '~> 1.1.0'
-    s.add_dependency 'nokogiri', '~> 1.10.0'
+    s.add_dependency 'nokogiri', '~> 1.19.0'
     s.add_dependency 'json_pure', '~> 1.8'
     s.add_dependency 'restforce', '>= 2.4', '< 4.0'
     s.add_dependency 'rubyzip', '~> 1.2', '>= 1.2.1'
