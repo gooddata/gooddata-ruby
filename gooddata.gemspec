@@ -43,7 +43,7 @@ Gem::Specification.new do |s|
     s.add_dependency 'restforce', '>= 2.4'
     s.add_dependency 'rubyzip'
   else
-    s.add_development_dependency 'rake', '~> 11.1'
+    s.add_development_dependency 'rake', '~> 13.0'
     s.add_development_dependency 'rubocop', '~> 0.81'
     s.add_development_dependency 'rspec', '~> 3.5.0'
     s.add_development_dependency 'rspec-expectations', '~> 3.5'
