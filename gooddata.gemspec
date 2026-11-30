@@ -80,9 +80,9 @@ Gem::Specification.new do |s|
     s.add_dependency 'activesupport', '>= 6.0.3.1'
     s.add_dependency 'i18n', '< 1.15'
   elsif RUBY_VERSION >= '2.5'
-    s.add_dependency 'activesupport', '< 7.0.0'
+    s.add_dependency 'activesupport', '< 8.1.5'
   else
-    s.add_dependency 'activesupport', '>= 5.2.4.3', '< 6.0'
+    s.add_dependency 'activesupport', '>= 5.2.4.3', '< 8.1.5'
   end
 
   if RUBY_VERSION >= '3.1'
