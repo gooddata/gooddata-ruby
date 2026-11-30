@@ -26,7 +26,7 @@ Gem::Specification.new do |s|
   s.homepage = 'http://github.com/gooddata/gooddata-ruby'
   s.require_paths = ['lib']
   # s.add_development_dependency 'bundler', "~> 1.14"
-  s.add_development_dependency 'license_finder', '~> 2.0'
+  s.add_development_dependency 'license_finder', '~> 7.0'
   s.add_development_dependency 'redcarpet', '~> 3.1' if RUBY_PLATFORM != 'java'
   if RUBY_VERSION >= '2.6'
     s.add_development_dependency 'rake', '~> 13.0'
