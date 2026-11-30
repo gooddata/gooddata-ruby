@@ -35,7 +35,7 @@ Gem::Specification.new do |s|
     s.add_development_dependency 'rspec', '~> 3.12.0'
     s.add_development_dependency 'rspec-expectations', '~> 3.12'
     s.add_development_dependency 'rspec_junit_formatter', '~> 0.6.0'
-    s.add_development_dependency 'webmock', '~> 3.26.0'
+    s.add_development_dependency 'webmock', '~> 3.42.0'
 
     s.add_dependency 'azure-storage-blob', '~> 2.0'
     s.add_dependency 'nokogiri', '~> 1', '>= 1.10.8'
