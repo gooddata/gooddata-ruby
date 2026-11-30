@@ -67,7 +67,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency 'pronto-rubocop', '>= 0.9' if RUBY_PLATFORM != 'java'
   s.add_development_dependency 'pronto-reek', '>= 0.9' if RUBY_PLATFORM != 'java'
   s.add_development_dependency 'vcr', '5.0.0'
-  s.add_development_dependency 'hashdiff', '~> 0.4'
+  s.add_development_dependency 'hashdiff', '~> 1.0'
 
   if RUBY_PLATFORM == 'java'
     s.add_development_dependency 'activerecord-jdbcsqlite3-adapter'
