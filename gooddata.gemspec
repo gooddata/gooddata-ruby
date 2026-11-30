@@ -32,7 +32,7 @@ Gem::Specification.new do |s|
     s.add_development_dependency 'rake', '~> 13.0'
     s.add_development_dependency 'rubocop', '>= 1.28'
     s.add_development_dependency 'rubocop-ast', '>= 1.24.1', '<= 1.42.0'
-    s.add_development_dependency 'rspec', '~> 3.12.0'
+    s.add_development_dependency 'rspec', '~> 3.13.0'
     s.add_development_dependency 'rspec-expectations', '~> 3.12'
     s.add_development_dependency 'rspec_junit_formatter', '~> 0.6.0'
     s.add_development_dependency 'webmock', '~> 3.26.0'
@@ -45,7 +45,7 @@ Gem::Specification.new do |s|
   else
     s.add_development_dependency 'rake', '~> 11.1'
     s.add_development_dependency 'rubocop', '~> 0.81'
-    s.add_development_dependency 'rspec', '~> 3.5.0'
+    s.add_development_dependency 'rspec', '~> 3.13.0'
     s.add_development_dependency 'rspec-expectations', '~> 3.5'
     s.add_development_dependency 'rspec_junit_formatter', '~> 0.3.0'
     s.add_development_dependency 'webmock', '~> 2.3.1'
