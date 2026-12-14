@@ -38,6 +38,7 @@ Gem::Specification.new do |s|
     s.add_development_dependency 'webmock', '~> 3.26.0'
 
     s.add_dependency 'azure-storage-blob', '~> 2.0'
+    s.add_dependency 'net-http', '< 0.11' if RUBY_PLATFORM == 'java'
     s.add_dependency 'nokogiri', '~> 1', '>= 1.10.8'
     s.add_dependency 'json_pure', '~> 2.6'
     s.add_dependency 'restforce', '>= 2.4'
