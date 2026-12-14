@@ -31,7 +31,7 @@ Gem::Specification.new do |s|
   if RUBY_VERSION >= '2.6'
     s.add_development_dependency 'rake', '~> 13.0'
     s.add_development_dependency 'rubocop', '>= 1.28'
-    s.add_development_dependency 'rubocop-ast', '>= 1.24.1', '<= 1.42.0'
+    s.add_development_dependency 'rubocop-ast', '>= 1.24.1', '<= 1.54.0'
     s.add_development_dependency 'rspec', '~> 3.12.0'
     s.add_development_dependency 'rspec-expectations', '~> 3.12'
     s.add_development_dependency 'rspec_junit_formatter', '~> 0.6.0'
