@@ -6,6 +6,8 @@ require_relative '../support/connection_helper'
 require_relative '../support/lcm_helper'
 require_relative '../support/s3_helper'
 require_relative '../support/constants'
+require_relative '../support/cleanup_helper'
+require_relative 'brick_runner'
 
 def create_suffix
   hostname = Socket.gethostname
@@ -244,7 +246,7 @@ shared_context 'lcm bricks' do |opts = {}|
     rescue StandardError => e
       GoodData.logger.warn("Failed to delete ADDv2 process. #{e}")
     end
-    projects_to_delete = $master_projects + $client_projects
+    projects_to_delete = BrickRunner.created_projects + $master_projects + $client_projects
 
     projects_to_delete += [@prod_output_stage_project] unless GoodData::Environment::VCR_ON
     projects_to_delete += [@project] unless ENV['REUSE_PROJECT']
@@ -259,24 +261,10 @@ shared_context 'lcm bricks' do |opts = {}|
       GoodData.logger.warn("Backtrace:\n#{e.backtrace.join("\n")}")
     end
 
-    projects_to_delete.reject(&:nil?).each do |project|
-      begin
-        # We need to delete the output stage explicitly
-        # because of https://jira.intgdc.com/browse/DSS-2967
-        project.add && project.add.output_stage && project.add.output_stage.delete
-      rescue StandardError => e
-        GoodData.logger.warn("Failed to delete output stage. #{e}")
-        GoodData.logger.warn("Backtrace:\n#{e.backtrace.join("\n")}")
-      end
-
-      begin
-        GoodData.logger.info("Deleting project \"#{project.title}\" with ID #{project.pid}")
-        project.delete unless project.deleted?
-      rescue StandardError => e
-        GoodData.logger.warn("Failed to delete project #{project.title}. #{e}")
-        GoodData.logger.warn("Backtrace:\n#{e.backtrace.join("\n")}")
-      end
-    end
+    Support::CleanupHelper.delete_projects(projects_to_delete)
+    BrickRunner.forget_created_projects
+    keep_pids = ENV['REUSE_PROJECT'] && @project ? [@project.pid] : []
+    Support::CleanupHelper.delete_stale_projects(@prod_rest_client, keep_pids: keep_pids)
 
     ConfigurationHelper.delete_datawarehouse(@prod_ads) if @prod_ads
     ConfigurationHelper.delete_datawarehouse(@ads) if @ads
