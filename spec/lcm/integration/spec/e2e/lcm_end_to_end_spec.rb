@@ -186,7 +186,7 @@ describe 'E2E the whole life-cycle', :vcr, :constraint => 'slow' do
   describe '6 - Subsequent Provisioning' do
     before(:all) do
       deleted_workspace = @workspaces.delete(@workspaces.first)
-      @deleted_workspace = @prod_rest_client.projects(:all).find { |p| p.title == deleted_workspace[:title] }
+      @deleted_workspace = $client_projects.find { |p| p.title == deleted_workspace[:title] }
       @test_context[:input_source_type] = 'ads'
       LcmHelper.create_workspace_table(
         @workspace_table_name,

@@ -57,6 +57,14 @@ class BrickRunner
       schedule
     end
 
+    def created_projects
+      @created_projects ||= []
+    end
+
+    def forget_created_projects
+      @created_projects = []
+    end
+
     private
 
     def extract_hidden_params(params)
@@ -72,7 +80,9 @@ class BrickRunner
 
     def fetch_projects(pids, opts)
       client = opts[:client]
-      pids.map { |id| client.projects(id) }
+      projects = pids.map { |id| client.projects(id) }
+      created_projects.concat(projects)
+      projects
     end
 
     def script_params(opts = {})
