@@ -1,4 +1,4 @@
-FROM ruby:3.2.1
+FROM ruby:4.1.0
 
 MAINTAINER Tomas Korcak <korczis@gmail.com>
 
